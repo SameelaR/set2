@@ -1,0 +1,23 @@
+* {
+  font-family: Arial;
+}
+
+form {
+  background: #fff;
+  padding: 15px;
+  width: 300px;
+  margin: auto;
+  border-radius: 8px;
+}
+
+input, textarea, button {
+  width: 100%;
+  padding: 8px;
+  margin: 8px 0;
+}
+
+button {
+  background: green;
+  color: #fff;
+  border: 0;
+}
